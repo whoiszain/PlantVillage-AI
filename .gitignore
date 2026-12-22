@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+models_export.zip
+.cache/
+kagglehub/
+node_modules/
+frontend/dist/
+.env
