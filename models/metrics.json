@@ -1,0 +1,19 @@
+{
+  "num_classes": 15,
+  "num_images": 20638,
+  "parameters": 12947663,
+  "epochs_run": 15,
+  "best_epoch": 13,
+  "batch_size": 32,
+  "train_accuracy": 80.83,
+  "val_accuracy": 91.99,
+  "test_accuracy": 91.48,
+  "precision_weighted": 0.9168,
+  "recall_weighted": 0.9148,
+  "f1_weighted": 0.9126,
+  "precision_macro": 0.8942,
+  "recall_macro": 0.8648,
+  "f1_macro": 0.8638,
+  "overfitting_gap": -11.16,
+  "verdict": "No meaningful overfitting: train and validation accuracy are close."
+}
